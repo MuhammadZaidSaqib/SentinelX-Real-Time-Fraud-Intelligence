@@ -1,0 +1,2 @@
+# Root convenience: backend Python dependencies
+-r backend/requirements.txt

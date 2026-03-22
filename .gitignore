@@ -1,0 +1,26 @@
+# Python
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/models/*.joblib
+**/models/*.json
+**/models/*.keras
+**/*.egg-info/
+**/.eggs/
+
+# Node
+**/node_modules/
+**/dist/
+**/.env
+**/.env.local
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+Desktop.ini
+
+# Logs / data (optional: remove line if you want to track sample data)
+*.log
